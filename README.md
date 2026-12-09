@@ -1,42 +1,38 @@
-<h1 align="center">✅ Jenny Mod — Official Download Hub</h1>
+<h1 align="center">📦 Jenny Mod — Archive Hub (Java Edition)</h1>
 
 <p align="center">
-  <b>The official and verified download source for the Jenny Mod (Fapcraft).</b><br>
-  Safe files for Minecraft Java Edition (Forge 1.18 - 1.21.11).
+  <b>A stable archive hub for the Jenny Mod (Fapcraft).</b><br>
+  Clean files, updated for Minecraft Forge 1.18 - 1.21.11.
 </p>
 
 <p align="center">
   <a href="../../releases/latest">
-    <img src="https://img.shields.io/badge/OFFICIAL_DOWNLOAD-ff69b4?style=for-the-badge&logo=java&logoColor=white" alt="Download Jenny Mod" height="50">
+    <img src="https://img.shields.io/badge/DOWNLOAD_JENNY_MOD-ff69b4?style=for-the-badge&logo=java&logoColor=white" alt="Download Jenny Mod" height="50">
   </a>
 </p>
 
 ---
 
-### 📌 About This Project
+### 📌 About This Hub
 
 The **Jenny Mod** (also known as **Fapcraft**) is one of the most popular companion mods in Minecraft history. 
 
-However, the internet is full of fake downloads, malware, and outdated versions. This repository is the **official and verified download hub** for the mod. We provide clean, safe, and working files for modern Forge versions (1.18 - 1.21.11).
+Over time, finding a working version for modern Forge updates has become difficult. This repository serves as an **archive hub** — we keep the original files organized, ensure they work on current versions (1.18 - 1.21.11), and provide a direct download link.
 
-**Why choose our download?**
-- ✅ **Verified Files:** Every file is scanned and tested before uploading.
-- ✅ **No Viruses:** We do not distribute executables or installers. Only `.jar` files.
-- ✅ **Up-to-Date:** Always the latest version for Forge 1.21.11.
-- ✅ **Official Archive:** We preserve the original mod files without any modifications.
+No installers. No executables. Just the `.jar` files you need for Java Edition.
 
 ---
 
 ### 🧩 Included Content
 
-Our official archive includes every classic character, fully ported to Forge 1.18 - 1.21.11:
+Our archive includes every classic character, fully ported to Forge 1.18 - 1.21.11:
 
-*   **Jenny** — The iconic companion (Fully working)
-*   **Ellie** — Support NPC (Fully working)
-*   **Bia** — Plush companion (Fully working)
-*   **Slime Girl** — Hybrid NPC (Fully working)
-*   **Goblin Girl** — Trader NPC (Fully working)
-*   **Luna** — Neko NPC (Fully working)
+*   **Jenny** — The iconic companion
+*   **Ellie** — Support NPC
+*   **Bia** — Plush companion
+*   **Slime Girl** — Hybrid NPC
+*   **Goblin Girl** — Trader NPC
+*   **Luna** — Neko NPC
 
 All NPCs have upgraded pathfinding, gift reactions, and dialogue trees.
 
@@ -51,7 +47,7 @@ All NPCs have upgraded pathfinding, gift reactions, and dialogue trees.
 
 **Steps:**
 1. Go to the **[Releases page](../../releases/latest)**.
-2. Click the **Official Download** button in the latest release.
+2. Click the **Download** button in the latest release.
 3. Extract the ZIP and find the `.jar` for your version.
 4. Place the `.jar` into `%appdata%\.minecraft\mods`.
 5. Launch with the Forge profile.
@@ -61,20 +57,20 @@ All NPCs have upgraded pathfinding, gift reactions, and dialogue trees.
 ### ❓ FAQ
 
 **Is this the official Jenny Mod?**
-Yes. This is the official download hub maintained by the community team. We work directly with the original files to ensure safety and compatibility.
+No, this is a community archive hub. We preserve and update the original files for Java Edition. All credit goes to the original creator.
 
 **Why does my antivirus block the `.jar`?**
 It's a false positive. Minecraft mods that modify game files often trigger antivirus warnings. Add it to your exclusions.
 
 **Does this work on Bedrock or MCPE?**
-No. This is a Java Edition exclusive download hub.
+No. This is a Java Edition exclusive archive.
 
 **Is this safe?**
-Yes. We are an official archive project. We verify every file before uploading. No executables, no installers, just clean `.jar` files.
+Yes. We are an archive project. The files are the original mod files, updated for modern Forge compatibility. No executables, no installers.
 
 ## ⚠️ Disclaimer
-This is a fan-made project. Not affiliated with Mojang or the original mod author.
+This is a fan-made archive. Not affiliated with Mojang or the original mod author.
 
 ---
 ### 🔎 Search Tags (Indexing)
-Jenny Mod official, Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod, safe Jenny Mod download.
+Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod archive, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod.
