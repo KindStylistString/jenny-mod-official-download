@@ -12,7 +12,7 @@
 
 ---
 
-![Jenny Mod Archive Banner](https://i.imgur.com/ТВОЯ_ССЫЛКА_НА_КАРТИНКУ.png)
+![Jenny Mod Archive Banner](https://i.postimg.cc/Qd12xkqL/UCH6lph-Ar-OYda-DVPdpe-IKa-A-toolbar-menu-thumbnail-2901ab85-6e33-4afc-a2f2-5ad58be1c800.png)
 
 ---
 
