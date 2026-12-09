@@ -110,4 +110,4 @@ This is a fan-made archive. Not affiliated with Mojang or the original mod autho
 
 ---
 ### 🔎 Search Tags (Indexing)
-Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod archive, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod.
+Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod archive, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod, mod-de-jenny.
