@@ -14,6 +14,12 @@
 
 ![Jenny Mod Archive Banner](https://i.postimg.cc/Qd12xkqL/UCH6lph-Ar-OYda-DVPdpe-IKa-A-toolbar-menu-thumbnail-2901ab85-6e33-4afc-a2f2-5ad58be1c800.png)
 
+<p align="center">
+  <a href="../../releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD_JENNY_MOD-ff69b4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Jenny Mod" height="60">
+  </a>
+</p>
+
 ---
 
 ### 📌 About This Hub
@@ -110,4 +116,4 @@ This is a fan-made archive. Not affiliated with Mojang or the original mod autho
 
 ---
 ### 🔎 Search Tags (Indexing)
-Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod archive, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod, mod-de-jenny.
+Jenny Mod download, Jenny Mod Fapcraft, Jenny Mod Forge, Jenny Mod 1.21, Jenny Mod archive, Jenny Mod Java, Minecraft Jenny Mod, Jenny NPC mod.
