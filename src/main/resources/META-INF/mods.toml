@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="jenny_mod_archive"
+version="1.0.0"
+displayName="Jenny Mod Archive Hub"
+authors="Archive Team"
+description='''
+A stable archive hub for the Jenny Mod (Fapcraft). 
+Clean files, updated for Minecraft Forge 1.18 - 1.21.11.
+'''
+
+[[dependencies.jenny_mod_archive]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jenny_mod_archive]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
